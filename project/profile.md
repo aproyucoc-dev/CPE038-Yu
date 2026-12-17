@@ -15,16 +15,16 @@
 
 Subject: Request for Endorsement Letter – CPE 038 Software Design Project
 
-Dear Lola,
+Dear Mr. Cellacay,
 
-I am Cin, a Computer Engineering student taking CPE 038 (Software Design). For our course project, I am designing a web-based retail management system to help track daily sales, inventory, expiration dates, customer credit (*utang*), and staff attendance/payroll.
+I am April Zen Yu, a Computer Engineering student taking CPE 038 (Software Design). For our course project, I am designing a web-based retail management system to help track daily sales, inventory, expiration dates, customer credit (*utang*), and staff attendance/payroll.
 
 I would like to request your permission to have your store as our project beneficiary and sign the Task Sheet 1 endorsement letter. This will only involve short interviews, observation, and reviewing our project requirements—using test data for the system and keeping your real store records safe and private.
 
 Thank you very much for your time and support!
 
 Sincerely,  
-Cin
+April Zen R. Yu
 
 ## Five Open Questions for the Interview
 
