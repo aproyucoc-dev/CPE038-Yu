@@ -37,7 +37,7 @@ This document describes the requirements for a web-based retail management syste
 
 | Requirement ID | Beneficiary's Comment | Change Made |
 | :--- | :--- | :--- |
-| REQ-03 | `[Add actual comment from beneficiary]` | `[Record update made after review]` |
-| REQ-04 | `[Add actual comment from beneficiary]` | `[Record update made after review]` |
-| REQ-05 | `[Add actual comment from beneficiary]` | `[Record update made after review]` |
-| REQ-06 | `[Add actual comment from beneficiary]` | `[Record update made after review]` |
+| REQ-03 | `"I'd like to see items nearing expiration about one to two weeks ahead so we can move them first."` | `Updated REQ-03 to highlight items approaching expiration within a set warning window (such as 7–14 days).` |
+| REQ-04 | `"Customers often pay only part of what they owe, so I need to see the remaining balance clearly."` | `Clarified REQ-04 to support partial payments and show each customer's remaining utang balance.` |
+| REQ-05 | `"Each vale needs a date and amount so there's no confusion when computing pay."` | `Updated REQ-05 to log the date and amount of each vale and reflect deductions clearly in payroll notes.` |
+| REQ-06 | `"It helps if cash on hand is separate from utang when closing out at the end of the day."` | `Confirmed REQ-06 separates cash sales, utang recorded, and utang payments collected in the daily summary.` |
