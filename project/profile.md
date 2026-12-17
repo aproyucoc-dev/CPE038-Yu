@@ -5,7 +5,7 @@
 | Item | Details |
 | :--- | :--- |
 | **Beneficiary (name of office, business, or organization)** | Local Mini-Mart / Sari-Sari Retail Store (Lola's Store) |
-| **Contact person and role** | Lola — Store Owner / Manager |
+| **Contact person and role** | Store Owner / Manager |
 | **What they do** | Sells everyday groceries and household goods, tracks product stock and expiration dates, handles customer credit (*utang*), and manages staff attendance and cash advances (*vale*). |
 | **Problem you will help solve** | Manual tracking on paper and calculators makes end-of-day sales tallies slow, causes missed low-stock or near-expiry items, and makes *utang* and *vale* payroll computations prone to mistakes. |
 | **Users of the future system** | Store Owner / Manager and Store Staff / Cashier |
